@@ -26,7 +26,9 @@ A modular scaffold for an affiliate-content automation platform with compliance 
   - `PipelineEngine` orchestration.
   - `ComplianceEngine`, `RateLimiter`, `Deduplicator` rails.
 - `app/models/schemas.py`
-  - Unified models (`Offer`, `PostPlan`, `PublishResult`, channel/status enums).
+  - Unified API models (`Offer`, `PostPlan`, `PublishResult`, channel/status enums).
+- `app/models/unified_schema.sql`
+  - Normalized Postgres tables for affiliate accounts, merchants, products, offers, links, campaigns, content, assets, publishing, newsletters, and analytics events.
 - `app/adapters/connectors/*`
   - `CJConnector`, `ImpactConnector` as source adapters.
 - `app/adapters/publishers/*`
